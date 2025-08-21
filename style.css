@@ -1,0 +1,49 @@
+body {
+  font-family: Calbiri, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+section {
+  background-color: pink;
+  margin: 30px;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+img {
+  border-radius: 50%; /* circle image */
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+button {
+  background-color: #007BFF;
+  color: pink;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0059b3;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
